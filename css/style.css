@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background-color: #f5f5f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.recipe-card{
+    width: 350px; 
+    /* largura fixa para card */
+    background-color: #ffff;
+    border-radius: 15px;
+    box-shadow: 0.8px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    /* Esta proriedade corta qualquer conteúdo filho que tente vazar para fora dos cantos do card, como a nossa imagem */
+}
+
+.recipe-image{
+    width: 100%; 
+    /* Torna a imagem responsíva e o define como 100% da largura do elemento pai (card - o recipe.card); a altura se ajusta automaticamente para manter a proporção*/
+    display: block; 
+    /* Garante que o navegador renderize a imagem como um bloco, removendo possiveis espaços que podem aparecer */
+}
+
+.recipe-content{
+    padding: 25px;
+    /* Afasta o texto das bordas para dar um "respiro" */
+}
+
+.recipe-title{
+    font-size:  1.5em; 
+    /* 24px */
+    color: #4a4a4a;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.recipe-description{
+    font-size: 10rem; 
+    /* 16px */
+    line-height: 1.5; 
+    /* Espaçamento entre as linhas do parágrafo */
+    color: #666;
+    margin-bottom: 0; 
+    /* Remove a margem de baixo do último elemento */
+}
